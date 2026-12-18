@@ -129,6 +129,6 @@ disable-model-invocation: true
 
 ## 仓库配置
 
-点名某个仓的固定门禁、迁移惯例、合入顺序时，读 [profiles/](profiles/) 下对应文件；没有就现场用 `gh` 查 ruleset / 开着的 PR，并写进本会话规则文件。
+点名某个仓的固定门禁、迁移惯例、合入顺序时，读 [profiles/](profiles/) 下对应文件；没有就现场用 `gh` 查 ruleset / 开着的 PR，并写进**本会话**规则文件（可含私有细节，勿提交进公开 skill 仓）。
 
-zy-de-control-pane 样例：[profiles/zy-de-control-pane.md](profiles/zy-de-control-pane.md)
+脱敏样例：[profiles/example.md](profiles/example.md)。真实私有仓配置放本机 / 私有处，不要当作公开样例。

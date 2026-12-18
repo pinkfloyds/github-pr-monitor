@@ -27,11 +27,11 @@ cd /path/to/github-pr-monitor && git pull
 
 在对话里点名 skill，例如：
 
-> 按 github-pr-monitor，开始监控 `zgine/zy-de-control-pane`，模式 auto-squash
+> 按 github-pr-monitor，开始监控 `owner/repo`，模式 auto-squash
 
 Agent 会先确认仓与合入模式，再订 PR/CI 订阅并按 `SKILL.md` 处理事件。
 
-仓库专属门禁见 `profiles/`。没有 profile 时 agent 用 `gh` 现场查 ruleset。
+仓库专属门禁可放 `profiles/`（公开仓只用脱敏样例 `profiles/example.md`）。没有 profile 时 agent 用 `gh` 现场查 ruleset；真实私有细节写本会话规则文件，别推进公开 skill。
 
 ## 合入模式
 
